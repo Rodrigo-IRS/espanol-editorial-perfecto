@@ -112,7 +112,7 @@ Cuando el texto sea un documento administrativo, escolar o un mensaje a tutores,
 
 Detalle completo con tablas de sustituciones, estructuras por género, estatus de cada fórmula (oficial, costumbre o recomendación general) y fuentes en [references/lenguaje-claro-y-documentos.md](references/lenguaje-claro-y-documentos.md).
 
-**Reparto con la comunicación:** esta skill corrige y pule el texto. El acto completo — audiencia, propósito, canal, momento, efecto y las conversaciones difíciles — lo diseña la skill compañera `comunicacion-efectiva`: si el problema es que el receptor se enojó, no vino o no hizo lo pedido, el caso es de comunicación aunque el texto sea perfecto.
+**Reparto con la comunicación:** esta skill corrige y pule el texto. El acto completo — audiencia, propósito, canal, momento, efecto y las conversaciones difíciles — lo diseña la skill compañera `comunicacion-efectiva`: si el problema es que el receptor se enojó, no vino o no hizo lo pedido, el caso es de comunicación aunque el texto sea perfecto. Y la recepción — comprender un texto, juzgarlo y procesar lecturas largas — es de la skill compañera `lectura-y-comprension`.
 ## 10. Otros géneros: periodística, divulgación, digital y narrativa
 
 - **Periodística:** pirámide invertida (lo esencial primero: qué, quién, cuándo, dónde, por qué y cómo en las primeras líneas); titular informativo que afirma el hecho, no que lo anuncia; atribución explícita de cada afirmación ("según informó…"); frases cortas y datos verificables; nada de adjetivos valorativos en la nota informativa (la opinión va en los géneros de opinión, firmados).
