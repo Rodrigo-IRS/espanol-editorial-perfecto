@@ -23,6 +23,8 @@ Elimina de raíz cualquier patrón típico de modelos de lenguaje o traducciones
   - **Preposiciones calcadas**: Corrige errores como *"con base a"* (usa *con base en* o *según*; *"en base a"* está admitido por el DPD 2.ª ed. pero es menos recomendable en registro culto), *"de acuerdo a"* (usa *de acuerdo con*), *"aplicar a un puesto"* (en registro formal prefiere *postularse a* o *solicitar un puesto*; *aplicar* con ese sentido es acepción americana recogida en el DLE, no un error en español de México), *"consistente de"* (usa *consistente en*), *"esperar por"* (usa *esperar a*) o *"a nivel de"* cuando significa *en el ámbito de*.
   - **Abuso de adverbios en *-mente***: Evita acumular varios en el mismo párrafo o usarlos como muletilla inicial (*"Adicionalmente"*, *"Específicamente"*, *"Crucialmente"*). Sustitúyelos por locuciones naturales (*además*, *en concreto*, *sobre todo*).
 
+La guía completa de limpieza anti-relleno — reglas, comprobaciones rápidas, puntuación por dimensiones y ejemplos — vive en [references/antirelleno-guia.md](references/antirelleno-guia.md), con sus catálogos (`antirelleno-frases.md`, `antirelleno-estructuras.md`, `antirelleno-variaciones-regionales.md`, `antirelleno-ejemplos.md`). Es el contenido de la antigua skill `basta-de-relleno`, absorbida aquí en diciembre de 2026.
+
 ## 2. Gramática y sintaxis estricta
 
 - **Gerundio**: Nunca uses el gerundio de posterioridad (*"Salió de la oficina, llegando tarde a casa"* -> *"Salió de la oficina y llegó tarde a casa"*) ni el gerundio especificativo con función de adjetivo (*"Se busca persona sabiendo inglés"* -> *"Se busca persona que sepa inglés"*).
