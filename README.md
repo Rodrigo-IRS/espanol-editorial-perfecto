@@ -21,13 +21,14 @@ Un dato que la investigación dejó claro: la AML no publica un manual de estilo
 - **Sin leísmo**: el sistema mexicano es *lo/la* para el complemento directo y *le* para el indirecto.
 - **Léxico del DEM**: no corrige los mexicanismos asentados (*carro, camión* "autobús", *alberca, chamarra, computadora, celular*) y aparta las voces coloquiales (marca "Popular" en el DEM) de los textos formales.
 - ***Ustedes* como único plural** de segunda persona; nunca *vosotros*.
-- Además: cero rasgos de IA y cero calcos del inglés, gramática y puntuación cuidadas, y una sección completa de **redacción académica y de investigación** (estructura IMRyD, registro, cohesión y citación APA 7 en español).
+- Además: cero rasgos de IA y cero calcos del inglés, gramática y puntuación cuidadas, una sección completa de **redacción académica y de investigación** (estructura IMRyD, registro, cohesión y citación APA 7 en español) y una capa práctica de **lenguaje claro, documentos oficiales y mensajes breves** (sección 9).
 
 ## Contenido
 
 - `SKILL.md` — la skill completa.
 - `references/norma-es-mx.md` — la norma del español de México en detalle: acentuación, mayúsculas, puntuación, prefijos, errores gramaticales frecuentes y léxico.
 - `references/redaccion-academica.md` — guía de redacción académica con ejemplos de referencias APA 7 por tipo de fuente.
+- `references/lenguaje-claro-y-documentos.md` — lenguaje claro (manual SFP), estructura y fórmulas de los documentos oficiales y escolares mexicanos (oficio, memorándum, circular, acta, constancia, solicitud, informe) y redacción breve para correos y mensajes a tutores, con el estatus de cada regla: oficial, costumbre o recomendación general.
 
 ## Instalación
 
